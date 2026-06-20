@@ -1,0 +1,7 @@
+openai
+pandas
+pydantic
+python-dotenv
+scikit-learn
+Pillow
+tenacity
